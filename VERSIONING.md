@@ -1,6 +1,6 @@
 # Site versions
 
-Every update of `privacy.html` or `support.html` is a new version, named by its date (YYYY-MM-DD).
+Every update of `privacy.html` or `support.html` is a new version, named by its date (YYYY-MM-DD); a second version on the same day adds .2, .3 (for example 2026-12-19.2).
 
 - Each page says its version and the DayTale build it describes, and links to `history.html`.
 - `versions.json` lists every version, oldest first: date, app build, what changed (zh / en / ja).

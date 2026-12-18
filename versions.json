@@ -16,5 +16,9 @@
   {"version": "2026-12-19", "build": "158",
    "changes": {"zh": "问一问写全发送的内容：问题和提问时间、查到的大小事、任务、人名和有关原文，追问时还有前几轮问答；同意可在设置里撤回。记录地点是设置里“个人记忆”旁边单独一项。常见问题分开写总结和问一问的确认方式。",
                "en": "Ask now lists everything it sends: the question and its time, the conversations, tasks, names and transcript parts it finds, and for a follow-up the last few questions and answers; consent can be withdrawn in Settings. Record Location is its own Settings row next to Personal Memory. The FAQ tells summaries' and Ask's confirmation apart.",
-               "ja": "質問で送る内容をすべて記載：質問と時刻、見つかった会話・タスク・名前・文字起こしの関係する部分、続けて質問したときは直前の質問と回答。同意は設定で取り消せます。場所を記録は「自分の記憶」の隣の独立した項目です。よくある質問で、要約と質問の確認の仕方を分けて記載。"}}
+               "ja": "質問で送る内容をすべて記載：質問と時刻、見つかった会話・タスク・名前・文字起こしの関係する部分、続けて質問したときは直前の質問と回答。同意は設定で取り消せます。場所を記録は「自分の記憶」の隣の独立した項目です。よくある質問で、要約と質問の確認の仕方を分けて記載。"}},
+  {"version": "2026-12-19.2", "build": "160",
+   "changes": {"zh": "隐私政策跟 App 构建 160 一致：第三方服务和免费试用两段分开写确认方式（总结、回顾每次确认，问一问第一次向一家服务提问前征求同意）；更新日期 2026 年 12 月 19 日。",
+               "en": "The privacy policy matches app build 160: the third-party and free-trial paragraphs tell apart how summaries and recaps (each send) and Ask (before the first question to each service) ask you; updated December 19, 2026.",
+               "ja": "プライバシーポリシーをアプリのビルド 160 に合わせました：第三者サービスと無料お試しの段落で、確認の仕方（要約・振り返りは毎回、質問はサービスごとに最初の質問の前）を分けて記載。更新日 2026年12月19日。"}}
 ]
