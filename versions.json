@@ -12,5 +12,9 @@
   {"version": "2026-12-18", "build": "155",
    "changes": {"zh": "隐私政策改由 App 内的隐私政策原文生成，两边一致：加上问一问、记录地点、提醒事项、我的声音、记忆文件，试用改为总结、回顾、问一问共用 10 次。支持页：全部功能和入口、使用条件、常见问题。每页写明版本和对应构建，旧版本存档。",
                "en": "The privacy policy is now made from the app's own policy text, so the two match: Ask, Record Location, Reminders, My Voice and memory files; one trial of 10 uses shared by summaries, recaps and Ask. Support: every feature and where to find it, requirements, FAQ. Each page names its version and app build; earlier versions are archived.",
-               "ja": "プライバシーポリシーはアプリ内のポリシーの文面から作るようにし、内容を一致させました：質問、場所の記録、リマインダー、自分の声、メモリファイル。お試しは要約・振り返り・質問で共通の 10 回。サポート：すべての機能と場所、動作条件、よくある質問。各ページに版とアプリのビルドを記載し、過去の版を保存します。"}}
+               "ja": "プライバシーポリシーはアプリ内のポリシーの文面から作るようにし、内容を一致させました：質問、場所の記録、リマインダー、自分の声、メモリファイル。お試しは要約・振り返り・質問で共通の 10 回。サポート：すべての機能と場所、動作条件、よくある質問。各ページに版とアプリのビルドを記載し、過去の版を保存します。"}},
+  {"version": "2026-12-19", "build": "158",
+   "changes": {"zh": "问一问写全发送的内容：问题和提问时间、查到的大小事、任务、人名和有关原文，追问时还有前几轮问答；同意可在设置里撤回。记录地点是设置里“个人记忆”旁边单独一项。常见问题分开写总结和问一问的确认方式。",
+               "en": "Ask now lists everything it sends: the question and its time, the conversations, tasks, names and transcript parts it finds, and for a follow-up the last few questions and answers; consent can be withdrawn in Settings. Record Location is its own Settings row next to Personal Memory. The FAQ tells summaries' and Ask's confirmation apart.",
+               "ja": "質問で送る内容をすべて記載：質問と時刻、見つかった会話・タスク・名前・文字起こしの関係する部分、続けて質問したときは直前の質問と回答。同意は設定で取り消せます。場所を記録は「自分の記憶」の隣の独立した項目です。よくある質問で、要約と質問の確認の仕方を分けて記載。"}}
 ]
