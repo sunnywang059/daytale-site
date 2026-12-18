@@ -1,0 +1,16 @@
+[
+  {"version": "2026-11-16", "commit": "a60fd31", "build": "",
+   "changes": {"zh": "第一版隐私政策和支持页。", "en": "First privacy policy and support page.", "ja": "最初のプライバシーポリシーとサポートページ。"}},
+  {"version": "2026-11-17", "commit": "e5f6bb0", "build": "",
+   "changes": {"zh": "隐私政策：写上联系邮箱。", "en": "Privacy: contact email.", "ja": "プライバシー：連絡先のメールアドレスを記載。"}},
+  {"version": "2026-12-02", "commit": "870c88d", "build": "",
+   "changes": {"zh": "隐私政策：加上“Google 连接”一节。", "en": "Privacy: Google Connections section.", "ja": "プライバシー：「Google との連携」の節を追加。"}},
+  {"version": "2026-12-07", "commit": "f86d052", "build": "131",
+   "changes": {"zh": "隐私政策：内置免费试用总结，设备上的模型。", "en": "Privacy: built-in free trial summaries and on-device models.", "ja": "プライバシー：内蔵の無料お試し要約と端末上のモデル。"}},
+  {"version": "2026-12-17", "commit": "eb531c5", "build": "154",
+   "changes": {"zh": "隐私政策：内置试用改为每台设备 10 次。", "en": "Privacy: the built-in trial gives 10 free results per device.", "ja": "プライバシー：内蔵のお試しは 1 台につき 10 回。"}},
+  {"version": "2026-12-18", "build": "155",
+   "changes": {"zh": "隐私政策改由 App 内的隐私政策原文生成，两边一致：加上问一问、记录地点、提醒事项、我的声音、记忆文件，试用改为总结、回顾、问一问共用 10 次。支持页：全部功能和入口、使用条件、常见问题。每页写明版本和对应构建，旧版本存档。",
+               "en": "The privacy policy is now made from the app's own policy text, so the two match: Ask, Record Location, Reminders, My Voice and memory files; one trial of 10 uses shared by summaries, recaps and Ask. Support: every feature and where to find it, requirements, FAQ. Each page names its version and app build; earlier versions are archived.",
+               "ja": "プライバシーポリシーはアプリ内のポリシーの文面から作るようにし、内容を一致させました：質問、場所の記録、リマインダー、自分の声、メモリファイル。お試しは要約・振り返り・質問で共通の 10 回。サポート：すべての機能と場所、動作条件、よくある質問。各ページに版とアプリのビルドを記載し、過去の版を保存します。"}}
+]
